@@ -22,21 +22,23 @@ https://github.com/user-attachments/assets/2c5914e7-b457-413d-8e0f-ae9f0bd88ea7
 
 ## Why Genesia?
 
-- **Research that keeps up with the build.** AI agents speed up building, but finding needs and checking ideas still take time. Genesia runs the Persona sessions and the analysis for you.
+- **Accelerate More Than the Build.** AI agents speed up building, but discovering needs and validating ideas still take time. Genesia automates Persona sessions and analysis to accelerate research and decisions across the product lifecycle.
 
-- **Personas use the product before they answer.** Each Persona has its own background, goals and preferences. It explores first, then answers from what it ran into, so its feedback follows its own journey.
+- **Personas That Experience Before They Answer.** Personas bring individual backgrounds, goals and preferences to their experience. The same Persona then answers from what it encountered, connecting feedback to its own journey.
 
-- **Start from what you already have.** Concepts, documents, screenshots and recordings become a review environment, or Personas can operate an isolated live prototype directly.
+- **Turn What You Have into a Research Environment.** Build review environments from concepts, documents, screens and recordings, or let Personas interact directly with an isolated live prototype.
 
-- **Findings you can check.** Interviews, surveys and reviews show shared needs, differing views and design tradeoffs. Each finding and recommendation links to the original answers and evidence.
+- **Turn Individual Feedback into Actionable Insights.** Use interviews, surveys and reviews to surface shared needs, differing perspectives and design tradeoffs. Trace findings and recommendations back to original answers and supporting evidence.
 
-- **Reusable studies with your own model.** A study is reusable Personas, an environment and a task. A public Persona pool, worked examples and any OpenAI-compatible model let individuals and small teams start quickly.
+- **Make Research Easier to Start and Reuse.** Compose studies from reusable Personas, environments and tasks. A public Persona pool, examples and your own model provider help individuals and small teams get started.
 
 Read more: [The ideas behind Genesia](docs/why-genesia.md).
 
 ## How It Works
 
 ![Genesia architecture: Persona Agents, environments, research methods and evidence-linked outputs](docs/figures/Genesia_architecture.svg)
+
+Genesia connects three parts: **Persona Agents**, **product environments** and **research tasks**. A study runs in four steps:
 
 1. **Pick Personas.** Use the bundled fictional pool, your own authorized profiles, or generate a cohort for the study.
 2. **Give them something to experience.** A live prototype in Chromium, a spec with screenshots, a recording, or, before any UI exists, only their profiles for a survey.
@@ -140,20 +142,6 @@ The survey, recording and live modes are alternatives, not required steps in a s
 The SDK and CLI share one runtime. Copilot Skills are optional guided workflows, not a requirement for using Genesia.
 Recordings support review of supplied evidence; they do not let a Persona operate the recorded application.
 Reports use English fixed interface text; the generated research prose can be English or Chinese.
-
-## FAQ
-
-**What is synthetic user research?**
-Asking AI Personas, each with its own profile, to try a product and answer research questions. Genesia uses it to form and check hypotheses early. It complements research with real people and does not replace it.
-
-**Can I use it before my product has a UI?**
-Yes. Run a profile-grounded survey with no product at all, or build a review environment from a spec and screenshots. See [Choose your workflow](#choose-your-workflow).
-
-**Which models does it work with?**
-Any OpenAI-compatible endpoint you configure. Live prototypes, screenshots and recordings need an image-capable model.
-
-**Where does my data go?**
-Genesia runs locally. Profiles, materials and screenshots are sent only to the model provider you configure, and only after you enable each permission in `task.yaml`. Saved runs stay in the directory you choose.
 
 ## Limits and Data Safety
 
