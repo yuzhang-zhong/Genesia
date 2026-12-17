@@ -6,6 +6,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.txt)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](pyproject.toml)
 
+## From What to Build to What Comes Next
+
+**Accelerate research and decisions across the product lifecycle.**
+
 Genesia is an open-source Python SDK and CLI for synthetic user research. Persona Agents first try your product, whether a live web prototype, a spec with screenshots, or a screen recording, and then answer your interviews, surveys and design reviews. The report traces every finding back to their original answers.
 
 Use it to decide which needs to explore, which ideas to pursue, how a design works, and what to improve next, and to run the same study again as the product changes.
